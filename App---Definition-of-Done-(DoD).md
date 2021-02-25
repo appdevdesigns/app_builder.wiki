@@ -17,11 +17,12 @@ The purpose of this page is to document the definition of done for the various t
 ## Mobile/Web App Release
 - [ ] Features deployed into PROD
 - [ ] Features have been validated
-- [ ] No priority/high bug
+- [ ] No 'priority/high' bug
 - [ ] Test Case written and passing 
 - [ ] Continuous Integration build passing?
 - [ ] Cross-browser testing done on Chrome and Safari
 - [ ] Mobile testing done on current top ? mobile devices according to analytics
+- [ ] No outstanding performance issues
 - [ ] Documentation updated
 - [ ] Training provided to clients	
 - [ ] Documentation written for how to use the app
